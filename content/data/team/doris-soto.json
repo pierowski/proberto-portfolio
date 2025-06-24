@@ -1,10 +1,10 @@
 {
     "type": "Person",
-    "firstName": "Doris",
-    "lastName": "Soto",
+    "firstName": "Pierpaolo",
+    "lastName": "Roberto",
     "image": {
         "type": "ImageBlock",
-        "url": "/images/about.jpg",
-        "altText": "Doris Soto photo"
+        "url": "/images/profilo.jpg",
+        "altText": "Pierpaolo Roberto photo"
     }
 }

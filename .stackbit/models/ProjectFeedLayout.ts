@@ -4,7 +4,7 @@ import { seoFields, seoFieldsGroup, styleFields, styleFieldsGroup } from './page
 export const ProjectFeedLayoutModel: Model = {
     type: 'page',
     name: 'ProjectFeedLayout',
-    label: 'Projects',
+    label: 'Projects (COMING SOON...)',
     hideContent: true,
     singleInstance: true,
     urlPath: '/projects',

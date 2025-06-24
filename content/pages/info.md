@@ -14,14 +14,11 @@ sections:
     colors: colors-f
     backgroundSize: full
     text: >+
-      # Hey I’m a developer. I’ve been born and raised in the world, and that’s
-      also where I’m based. I’m currently a free agent, ex-this, ex-that,
-      ex-super big name. When I’m not coding, writing or creating, I eat
-      cereals. I have a dog, check her out [@mygod](https://www.stackbit.com/).
+      # Hey I’m a developer. I'm a fullstack (even if I prefer frontend), with a passion for technology, programming and also gaming. In the past I also tried graphics and I must say I had a lot of fun (I can always try again). I was born in Lecce and for my studies I moved to Florence, a city that still hosts me. I love traveling and I hope one day to become a freelancer and be able to work from any part of the world. See you soon!
 
     media:
       type: ImageBlock
-      url: /images/about.jpg
+      url: /images/profilo.jpeg
       altText: Hero image
     styles:
       self:
@@ -55,26 +52,14 @@ sections:
     subtitle: 'I worked with these folks:'
     images:
       - type: ImageBlock
-        url: /images/logo1.svg
-        altText: Logo one
-        caption: Logo one
+        url: /images/drwolf.png
+        altText: DrWolf
+        caption: DrWolf
       - type: ImageBlock
-        url: /images/logo2.svg
-        altText: Logo two
-        caption: Logo two
-      - type: ImageBlock
-        url: /images/logo3.svg
-        altText: Logo three
-        caption: Logo three
-      - type: ImageBlock
-        url: /images/logo4.svg
-        altText: Logo four
-        caption: Logo four
-      - type: ImageBlock
-        url: /images/logo5.svg
-        altText: Logo five
-        caption: Logo five
-    spacing: 3
+        url: /images/Ponte-1.svg
+        altText: Bridge Consulting
+        caption: Bridge Consulting
+    spacing: 5
     columns: 5
     aspectRatio: auto
     showCaption: false
@@ -108,7 +93,7 @@ sections:
         actions:
           - type: Link
             label: GitHub
-            url: 'https://github.com/'
+            url: 'https://github.com/pierowski'
         styles:
           self:
             textAlign: left
@@ -116,7 +101,7 @@ sections:
         actions:
           - type: Link
             label: Twitter
-            url: 'https://twitter.com/'
+            url: 'https://x.com/pierolocchio91'
         styles:
           self:
             textAlign: left
@@ -124,15 +109,7 @@ sections:
         actions:
           - type: Link
             label: LinkedIn
-            url: 'https://www.linkedin.com/'
-        styles:
-          self:
-            textAlign: left
-      - type: FeaturedItem
-        actions:
-          - type: Link
-            label: CodePen
-            url: 'https://codepen.io/'
+            url: 'https://www.linkedin.com/in/pierpaolo-roberto-99167ba6'
         styles:
           self:
             textAlign: left
@@ -148,7 +125,15 @@ sections:
         actions:
           - type: Link
             label: Instagram
-            url: 'https://www.instagram.com/'
+            url: 'https://www.instagram.com/pierpaoloroberto'
+        styles:
+          self:
+            textAlign: left
+      - type: FeaturedItem
+        actions:
+          - type: Link
+            label: Twitch
+            url: 'https://www.twitch.tv/pierowski'
         styles:
           self:
             textAlign: left
@@ -182,19 +167,23 @@ sections:
       - type: Label
         label: 'WEB 1, 2, 3'
       - type: Label
-        label: React
+        label: Vue.js
       - type: Label
-        label: Microsoft Office
+        label: Angular
       - type: Label
         label: Next.js
       - type: Label
         label: Netlify
       - type: Label
-        label: Pancakes
+        label: Spring
+      - type: Label
+        label: Quarkus
       - type: Label
         label: C++
       - type: Label
-        label: Swift
+        label: Java
+      - type: Label
+        label: Node.js
   - type: DividerSection
     styles:
       self:
@@ -211,7 +200,7 @@ sections:
     subtitle: 'Contact:'
     colors: colors-f
     text: |
-      [thisismyemail.@myemail.me](mailto:thisismyemail.@myemail.me)
+      [pierpaoloroberto@gmail.com](mailto:pierpaoloroberto@gmail.com)
   - type: DividerSection
     styles:
       self:
@@ -231,40 +220,28 @@ sections:
         text: |-
           **Current**
 
-          * freelance @freelance.me
+          * fullstack at @DrWolf
 
-          **2018-2021**
+          **2019-2023**
 
-          * fullstack at this startup
+          * fullstack at @BrigeConsulting
 
-          **2015**
+          **2018-2019**
 
-          * senior front-end at this place
-
-          **2013**
-
-          * intern developer at a big company
-
-          **2011**
-
-          * flipping burgers
+          * stage at @Absolute
         styles:
           self:
             textAlign: left
       - type: FeaturedItem
         subtitle: 'Education:'
         text: |-
-          **2015-2018**
+          **2011-2018**
 
-          * ba computer sciense at a semi fancy school
+          * degree in computer engineering at @University of Florence
 
-          **2014**
+          **2006-2011**
 
-          * react certificate somewhere
-
-          **2011**
-
-          * my highschool
+          * my highschool (ITIS E.Fermi, Lecce)
         styles:
           self:
             textAlign: left
