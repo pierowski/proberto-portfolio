@@ -56,23 +56,14 @@
         "contacts": {
             "type": "ContactBlock",
             "title": "Contact details",
-            "phoneNumber": "(+39) 328 8836356",
-            "phoneAltText": "My phone number",
             "email": "pierpaoloroberto@gmail.com",
-            "emailAltText": "My email",
-            "address": "Firenze, Via Chiusi 5 - 50142 (Italy)",
-            "addressAltText": "My address"
+            "emailAltText": "My email"
         },
         "copyrightText": "Powered by [Netlify](https://www.netlify.com/)",
         "styles": {
             "self": {
                 "width": "narrow",
-                "padding": [
-                    "pt-16",
-                    "pb-16",
-                    "pr-4",
-                    "pl-4"
-                ]
+                "padding": ["pt-16", "pb-16", "pr-4", "pl-4"]
             }
         }
     }

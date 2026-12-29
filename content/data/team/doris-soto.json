@@ -4,7 +4,7 @@
     "lastName": "Roberto",
     "image": {
         "type": "ImageBlock",
-        "url": "/images/profilo.jpg",
+        "url": "/images/profile_color.jpg",
         "altText": "Pierpaolo Roberto photo"
     }
 }

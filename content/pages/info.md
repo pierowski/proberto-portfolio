@@ -18,7 +18,7 @@ sections:
 
     media:
       type: ImageBlock
-      url: /images/profilo.jpeg
+      url: /images/profile_color.jpeg
       altText: Hero image
     styles:
       self:
