@@ -242,6 +242,44 @@ sections:
           - pr-4
         borderWidth: 1
         borderStyle: solid
+  - type: FeaturedProjectsSection
+    elementId: projects
+    title: Projects
+    subtitle: 'Selected projects I have contributed to:'
+    colors: colors-f
+    variant: variant-a
+    showDate: false
+    showDescription: true
+    showFeaturedImage: true
+    showReadMoreLink: true
+    projects:
+      - content/pages/projects/why-only-white.md
+      - content/pages/projects/assist.md
+    actions:
+      - type: Link
+        label: View all projects
+        url: /projects/
+    styles:
+      self:
+        height: auto
+        width: wide
+        padding:
+          - pt-8
+          - pb-8
+          - pl-4
+          - pr-4
+        textAlign: left
+  - type: DividerSection
+    styles:
+      self:
+        width: wide
+        padding:
+          - pt-8
+          - pb-8
+          - pl-4
+          - pr-4
+        borderWidth: 1
+        borderStyle: solid
   - type: FeaturedItemsSection
     subtitle: 'You can find me here:'
     colors: colors-f

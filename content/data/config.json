@@ -7,7 +7,14 @@
         "isSticky": false,
         "title": "PR PORTFOLIO",
         "isTitleVisible": true,
-        "primaryLinks": [],
+        "primaryLinks": [
+            {
+                "type": "Link",
+                "label": "Projects",
+                "url": "/projects/",
+                "altText": "Projects"
+            }
+        ],
         "socialLinks": [
             {
                 "type": "Social",

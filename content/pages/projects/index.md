@@ -1,6 +1,6 @@
 ---
 type: ProjectFeedLayout
-title: Projects (COMING SOON...)
+title: Projects
 colors: colors-a
 backgroundImage:
   type: BackgroundImage
